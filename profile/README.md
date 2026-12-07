@@ -1,18 +1,19 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/sonarium.svg" width="104" alt="Sonarium" />
   <h1>sonarium</h1>
-  <p><strong>A mobile first music player for Android. Local files, downloads, playlists, lyrics, plugins.</strong></p>
+  <p><strong>a mobile-first music player for android, built on the nuclear backend</strong></p>
   <p>
+    <a href="https://git.cafe/sonariumapp/sonarium/releases"><img src="https://img.shields.io/badge/download-git.cafe-d7263d" alt="download"></a>
     <a href="https://github.com/sonariumapp/sonarium/releases"><img src="https://img.shields.io/github/v/release/sonariumapp/sonarium?include_prereleases&label=release&color=d7263d" alt="release"></a>
     <a href="https://github.com/sonariumapp/sonarium/blob/master/LICENSE"><img src="https://img.shields.io/github/license/sonariumapp/sonarium?color=7de3ff" alt="license"></a>
     <a href="https://sonariumapp.github.io/docs/"><img src="https://img.shields.io/badge/docs-sonariumapp.github.io-7de3ff" alt="docs"></a>
-    <a href="https://sonariumapp.github.io/changelog.html"><img src="https://img.shields.io/badge/changelog-latest-d7263d" alt="changelog"></a>
   </p>
   <p>
-    <a href="https://github.com/sonariumapp/sonarium/releases">Download</a> ·
+    <a href="https://git.cafe/sonariumapp/sonarium/releases">Download</a> ·
     <a href="https://sonariumapp.github.io">Website</a> ·
     <a href="https://sonariumapp.github.io/docs/">Docs</a> ·
-    <a href="https://sonariumapp.github.io/changelog.html">Changelog</a>
+    <a href="https://sonariumapp.github.io/changelog/">Changelog</a> ·
+    <a href="https://git.cafe/sonariumapp/sonarium">Source</a>
   </p>
 </div>
 
@@ -23,31 +24,41 @@
 sonarium is an android music player built on the nuclear backend and api ecosystem.
 
 - **android-first playback:** a flat ui with a foreground media service for lock screen, notification, bluetooth/headset buttons and audio focus. audio plays through the webview so local eq and replaygain stay available.
-- **built for phones:** designed for older and newer android devices, with queue and player updates isolated from playback ticks.
+- **built for phones:** arm64-v8a and armeabi-v7a in one apk, designed for older and newer android devices, with queue and player updates isolated from playback ticks.
 - **your music:** local files, offline downloads, playlists, lyrics and plugins.
 - **nuclear backend:** uses the nuclear backend and api packages. no unrelated third-party services.
-- **private by default:** no telemetry, no tracking, no accounts, no google play, no microtransactions. a small built-in host blocklist drops known ad and tracker requests.
+- **private by default:** no telemetry, no tracking, no accounts, no google play, no microtransactions. a generated host blocklist (easylist and easyprivacy via adnauseam's defaults) drops known ad and tracker requests, with provider allowlists.
 - **hardened:** no in-app apk sideloading, no p2p or spotify sync server, scoped file access, and stream verification removed.
-- **hifi aware:** replaygain for local files and downloads, a dsp bypass / external eq mode, and output device info for usb dacs. webview audio is still decoded and mixed by android, so this is not bit-perfect.
+- **hifi aware:** replaygain for local files and downloads, a dsp bypass / external eq mode, and output device info for usb dacs. webview audio is still decoded and mixed by android, so this is not bit-perfect. native dsd is on the roadmap.
 - **works with vpn/proxy:** built to work well on restricted networks.
+
+## screenshots
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonarium/dev/assets/screenshots/home.png" width="180" alt="home" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonarium/dev/assets/screenshots/playlist.png" width="180" alt="playlist with custom cover" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonarium/dev/assets/screenshots/downloads.png" width="180" alt="offline downloads" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonarium/dev/assets/screenshots/now-playing.png" width="180" alt="now playing" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonarium/dev/assets/screenshots/album.png" width="180" alt="album" />
+</p>
 
 ## projects
 
 | repository | what it is |
 | --- | --- |
 | [sonarium](https://github.com/sonariumapp/sonarium) | the android app: playback, queue, local library, plugins, themes, jam |
+| [sonarium-patches](https://github.com/sonariumapp/sonarium-patches) | the fork delta and notes for turning nuclear mobile into sonarium |
 | [sonarium-plugins](https://github.com/sonariumapp/sonarium-plugins) | the plugin registry the app reads: mobile-only, hash-pinned, upstream sync |
 | [sonarium-community-plugins](https://github.com/sonariumapp/sonarium-community-plugins) | community plugin submissions, template, code checks and packaging |
 | [sonarium-themes](https://github.com/sonariumapp/sonarium-themes) | the curated theme registry the app reads, tuned for mobile |
 | [sonarium-community-themes](https://github.com/sonariumapp/sonarium-community-themes) | community theme submissions with full-token and contrast checks |
-| [theme-registry](https://github.com/sonariumapp/theme-registry) | mirror of the upstream theme registry |
 | [sonariumapp.github.io](https://github.com/sonariumapp/sonariumapp.github.io) | website, docs and changelog |
 
 ## install
 
-- **GitHub Releases:** [signed APK](https://github.com/sonariumapp/sonarium/releases)
+- **GitCafe Releases:** [signed apk](https://git.cafe/sonariumapp/sonarium/releases)
+- **GitHub mirror:** [releases](https://github.com/sonariumapp/sonarium/releases)
 - **Obtainium:** add `https://github.com/sonariumapp/sonarium` and enable pre-releases while the app is in beta.
-- **F-Droid:** submission in progress.
 
 ## plugins and themes
 
@@ -59,31 +70,21 @@ community work goes through
 [sonarium-community-plugins](https://github.com/sonariumapp/sonarium-community-plugins)
 and
 [sonarium-community-themes](https://github.com/sonariumapp/sonarium-community-themes).
-submissions are checked for manifest, permissions, forbidden native/browser
-apis, esbuild output, package size and sha256; themes are checked for complete
-light/dark tokens and wcag contrast. passing ci is not automatic acceptance.
 
-## security and privacy
+## forking nuclear mobile
 
-sonarium collects nothing it does not need for the action you requested. there
-is no telemetry, analytics, crash reporting or account endpoint. network
-requests go to the providers and plugins you enable, plus registry and update
-checks. jam is paired per browser with a revocable token, and the api is
-versioned under `/api/v1`.
+the delta patch, fork notes and regeneration scripts live in
+[sonarium-patches](https://github.com/sonariumapp/sonarium-patches)
+([git.cafe](https://git.cafe/sonariumapp/sonarium-patches)).
 
-report a security issue privately via the repository security policy rather
-than a public issue.
+work on a new branch, not on `main`, and keep a clean checkout or backup. the
+repo is archived once 1.0.0 ships.
 
-## contributing
+## credits
 
-- bug reports and feature requests: open an issue on the app repo.
-- plugins and themes: use the community repos above; start with the template
-  and run the checks before opening a PR.
-- each repo's `AGENTS.md` applies. no ai-agent contributions from new
-  contributors, no vibecoded PRs, and no pushes or releases without explicit
-  maintainer permission.
+- [nuclear](https://github.com/nukeop/nuclear) backend and API by nukeop and contributors
+- media session lyrics extras by [Jecka](https://github.com/jecka22lr)
 
 ## license
 
-free and open source. the app is agpl-3.0-only; each plugin, theme and registry
-keeps the license stated in its own repo.
+AGPL-3.0-only.
