@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/sonarium.svg" width="104" alt="Sonarium" />
   <h1>sonarium</h1>
-  <p><strong>a mobile-first music player for android, built on the nuclear backend</strong></p>
+  <p><strong>an android music player, with a desktop port in progress. built on the nuclear backend</strong></p>
   <p>
     <a href="https://git.cafe/sonariumapp/sonarium/releases"><img src="https://img.shields.io/badge/download-git.cafe-d7263d" alt="download"></a>
     <a href="https://github.com/sonariumapp/sonarium/releases"><img src="https://img.shields.io/github/v/release/sonariumapp/sonarium?include_prereleases&label=release&color=d7263d" alt="release"></a>
@@ -21,7 +21,7 @@
 
 ## what it is
 
-sonarium is an android music player built on the nuclear backend and api ecosystem.
+sonarium is an android music player built on the nuclear backend and api ecosystem. a desktop port is in progress, built on the nuclear desktop app.
 
 - **android-first playback:** a flat ui with a foreground media service for lock screen, notification, bluetooth/headset buttons and audio focus. audio plays through the webview so local eq and replaygain stay available.
 - **built for phones:** arm64-v8a and armeabi-v7a in one apk, designed for older and newer android devices, with queue and player updates isolated from playback ticks.
@@ -31,6 +31,7 @@ sonarium is an android music player built on the nuclear backend and api ecosyst
 - **hardened:** no in-app apk sideloading, no p2p or spotify sync server, scoped file access, and stream verification removed.
 - **hifi aware:** replaygain for local files and downloads, a dsp bypass / external eq mode, and output device info for usb dacs. webview audio is still decoded and mixed by android, so this is not bit-perfect. native dsd is on the roadmap.
 - **works with vpn/proxy:** built to work well on restricted networks.
+- **desktop in progress:** a linux-first desktop port is in the `sonarium-desktop` repo. not released yet.
 
 ## screenshots
 
@@ -47,10 +48,11 @@ sonarium is an android music player built on the nuclear backend and api ecosyst
 | repository | what it is |
 | --- | --- |
 | [sonarium](https://github.com/sonariumapp/sonarium) | the android app: playback, queue, local library, plugins, themes, jam |
+| [sonarium-desktop](https://github.com/sonariumapp/sonarium-desktop) | the desktop port in progress, built on nuclear desktop. private, not released |
 | [sonarium-patches](https://github.com/sonariumapp/sonarium-patches) | the fork delta and notes for turning nuclear mobile into sonarium |
-| [sonarium-plugins](https://github.com/sonariumapp/sonarium-plugins) | the plugin registry the app reads: mobile-only, hash-pinned, upstream sync |
+| [sonarium-plugins](https://github.com/sonariumapp/sonarium-plugins) | the plugin registry the app reads: hash-pinned, signed, upstream sync |
 | [sonarium-community-plugins](https://github.com/sonariumapp/sonarium-community-plugins) | community plugin submissions, template, code checks and packaging |
-| [sonarium-themes](https://github.com/sonariumapp/sonarium-themes) | the curated theme registry the app reads, tuned for mobile |
+| [sonarium-themes](https://github.com/sonariumapp/sonarium-themes) | the curated theme registry the app reads |
 | [sonarium-community-themes](https://github.com/sonariumapp/sonarium-community-themes) | community theme submissions with full-token and contrast checks |
 | [sonariumapp.github.io](https://github.com/sonariumapp/sonariumapp.github.io) | website, docs and changelog |
 
@@ -59,6 +61,16 @@ sonarium is an android music player built on the nuclear backend and api ecosyst
 - **GitCafe Releases:** [signed apk](https://git.cafe/sonariumapp/sonarium/releases)
 - **GitHub mirror:** [releases](https://github.com/sonariumapp/sonarium/releases)
 - **Obtainium:** add `https://github.com/sonariumapp/sonarium` and enable pre-releases while the app is in beta.
+- **Desktop:** not available yet. the port is in progress and has no download.
+
+## desktop
+
+The desktop port targets linux first, as the same app on Void, Gentoo, NixOS,
+Debian, Ubuntu, Fedora, Arch, openSUSE and other current distros. It targets
+native Wayland, X11 and XWayland, and does not depend on GNOME or KDE. Packaging
+targets are AppImage, Flatpak, deb, rpm, Nix, AUR, Void and Gentoo.
+
+The port is early and not released. There is no download and no release date.
 
 ## plugins and themes
 
