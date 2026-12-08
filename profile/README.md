@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/sonarium.svg" width="104" alt="Sonarium" />
   <h1>sonarium</h1>
-  <p><strong>an android music player, with a desktop port in progress. built on the nuclear backend</strong></p>
+  <p><strong>a mobile and desktop first music player. local files, downloads, playlists, lyrics, plugins.</strong></p>
   <p>
     <a href="https://git.cafe/sonariumapp/sonarium/releases"><img src="https://img.shields.io/badge/download-git.cafe-d7263d" alt="download"></a>
     <a href="https://github.com/sonariumapp/sonarium/releases"><img src="https://img.shields.io/github/v/release/sonariumapp/sonarium?include_prereleases&label=release&color=d7263d" alt="release"></a>
@@ -21,7 +21,7 @@
 
 ## what it is
 
-sonarium is an android music player built on the nuclear backend and api ecosystem. a desktop port is in progress, built on the nuclear desktop app.
+sonarium is a mobile and desktop first music player. local files, downloads, playlists, lyrics, plugins. built on the nuclear backend and api ecosystem, with a desktop port in progress.
 
 - **android-first playback:** a flat ui with a foreground media service for lock screen, notification, bluetooth/headset buttons and audio focus. audio plays through the webview so local eq and replaygain stay available.
 - **built for phones:** arm64-v8a and armeabi-v7a in one apk, designed for older and newer android devices, with queue and player updates isolated from playback ticks.
