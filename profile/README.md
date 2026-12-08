@@ -83,7 +83,9 @@ repo is archived once 1.0.0 ships.
 ## credits
 
 - [nuclear](https://github.com/nukeop/nuclear) backend and API by nukeop and contributors
+- ivan/skye for [nuclear mobile](https://github.com/ivan-petrovich1/nuclear-mobile)
 - media session lyrics extras by [Jecka](https://github.com/jecka22lr)
+
 
 ## license
 
