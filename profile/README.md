@@ -90,10 +90,8 @@ and
 
 the delta patch, fork notes and regeneration scripts live in
 [sonarium-patches](https://github.com/sonariumapp/sonarium-patches)
-([git.cafe](https://git.cafe/sonariumapp/sonarium-patches)).
-
-work on a new branch, not on `main`, and keep a clean checkout or backup. the
-repo is archived once 1.0.0 ships.
+([git.cafe](https://git.cafe/sonariumapp/sonarium-patches)). 1.0.0 shipped, so
+that repo is archived: the patches stay readable, no new deltas are added.
 
 ## credits
 

@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="{{raw:site:main:sonarium.svg}}" width="104" alt="Sonarium" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/sonarium.svg" width="104" alt="Sonarium" />
   <h1>sonarium</h1>
   <p><strong>a mobile and desktop first music player. local files, downloads, playlists, lyrics, plugins.</strong></p>
   <p>
@@ -37,11 +37,11 @@ sonarium is a mobile and desktop first music player. local files, downloads, pla
 ## screenshots
 
 <p align="center">
-  <img src="{{raw:site:main:assets/screen-home.png}}" width="180" alt="home" />
-  <img src="{{raw:site:main:assets/screen-playlist.png}}" width="180" alt="playlist with custom cover" />
-  <img src="{{raw:site:main:assets/screen-downloads.png}}" width="180" alt="offline downloads" />
-  <img src="{{raw:site:main:assets/screen-now-playing.png}}" width="180" alt="now playing" />
-  <img src="{{raw:site:main:assets/screen-album.png}}" width="180" alt="album" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-home.png" width="180" alt="home" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-playlist.png" width="180" alt="playlist with custom cover" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-downloads.png" width="180" alt="offline downloads" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-now-playing.png" width="180" alt="now playing" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-album.png" width="180" alt="album" />
 </p>
 
 ## projects
@@ -55,7 +55,7 @@ sonarium is a mobile and desktop first music player. local files, downloads, pla
 | [sonarium-community-plugins]({{base}}/sonarium-community-plugins) | community plugin submissions, template, code checks and packaging |
 | [sonarium-themes]({{base}}/sonarium-themes) | the curated theme registry the app reads |
 | [sonarium-community-themes]({{base}}/sonarium-community-themes) | community theme submissions with full-token and contrast checks |
-| [site]({{site_repo}}) | website, docs and changelog |
+| [site](https://github.com/sonariumapp/sonariumapp.github.io) | website, docs and changelog |
 
 ## install
 
@@ -88,10 +88,8 @@ and
 
 the delta patch, fork notes and regeneration scripts live in
 [sonarium-patches]({{base}}/sonarium-patches)
-([git.cafe](https://git.cafe/sonariumapp/sonarium-patches)).
-
-work on a new branch, not on `main`, and keep a clean checkout or backup. the
-repo is archived once 1.0.0 ships.
+([git.cafe](https://git.cafe/sonariumapp/sonarium-patches)). 1.0.0 shipped, so
+that repo is archived: the patches stay readable, no new deltas are added.
 
 ## credits
 
