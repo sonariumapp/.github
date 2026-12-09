@@ -26,9 +26,10 @@ sonarium is a mobile and desktop first music player. local files, downloads, pla
 - **android-first playback:** a flat ui with a foreground media service for lock screen, notification, bluetooth/headset buttons and audio focus. audio plays through the webview so local eq and replaygain stay available.
 - **built for phones:** arm64-v8a and armeabi-v7a in one apk, designed for older and newer android devices, with queue and player updates isolated from playback ticks.
 - **your music:** local files, offline downloads, playlists, lyrics and plugins.
+- **1.0.0:** encrypted local backups, a privacy dashboard, strict offline mode, a signed plugin registry with rollback, a native media3 queue and release checksums with build provenance.
 - **nuclear backend:** uses the nuclear backend and api packages. no unrelated third-party services.
 - **private by default:** no telemetry, no tracking, no accounts, no google play, no microtransactions. a generated host blocklist (easylist and easyprivacy via adnauseam's defaults) drops known ad and tracker requests, with provider allowlists.
-- **hardened:** no in-app apk sideloading, no p2p or spotify sync server, scoped file access, and stream verification removed.
+- **hardened:** no in-app apk sideloading, no p2p or spotify sync server, scoped file access, and stream candidates validated before playback.
 - **hifi aware:** replaygain for local files and downloads, a dsp bypass / external eq mode, and output device info for usb dacs. webview audio is still decoded and mixed by android, so this is not bit-perfect. native dsd is on the roadmap.
 - **works with vpn/proxy:** built to work well on restricted networks.
 - **desktop in progress:** a linux-first desktop port is in the `sonarium-desktop` repo. not released yet.
@@ -47,7 +48,7 @@ sonarium is a mobile and desktop first music player. local files, downloads, pla
 
 | repository | what it is |
 | --- | --- |
-| [sonarium](https://github.com/sonariumapp/sonarium) | the android app: playback, queue, local library, plugins, themes, jam |
+| [sonarium](https://github.com/sonariumapp/sonarium) | the android app: playback, queue, local library, plugins, themes, jam, encrypted backups and offline mode |
 | [sonarium-desktop](https://github.com/sonariumapp/sonarium-desktop) | the desktop port in progress, built on nuclear desktop. private, not released |
 | [sonarium-patches](https://github.com/sonariumapp/sonarium-patches) | the fork delta and notes for turning nuclear mobile into sonarium |
 | [sonarium-plugins](https://github.com/sonariumapp/sonarium-plugins) | the plugin registry the app reads: hash-pinned, signed, upstream sync |
@@ -60,7 +61,7 @@ sonarium is a mobile and desktop first music player. local files, downloads, pla
 
 - **GitCafe Releases:** [signed apk](https://git.cafe/sonariumapp/sonarium/releases)
 - **GitHub mirror:** [releases](https://github.com/sonariumapp/sonarium/releases)
-- **Obtainium:** add `https://github.com/sonariumapp/sonarium` and enable pre-releases while the app is in beta.
+- **Obtainium:** add `https://github.com/sonariumapp/sonarium`.
 - **Desktop:** not available yet. the port is in progress and has no download.
 
 ## desktop
