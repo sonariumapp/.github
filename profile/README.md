@@ -1,19 +1,21 @@
+<!-- generated from README.template.md by scripts/render-profile.sh; edit the template, not this file -->
+
 <div align="center">
   <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/sonarium.svg" width="104" alt="Sonarium" />
   <h1>sonarium</h1>
   <p><strong>a mobile and desktop first music player. local files, downloads, playlists, lyrics, plugins.</strong></p>
   <p>
-    <a href="https://git.cafe/sonariumapp/sonarium/releases"><img src="https://img.shields.io/badge/download-git.cafe-d7263d" alt="download"></a>
-    <a href="https://github.com/sonariumapp/sonarium/releases"><img src="https://img.shields.io/github/v/release/sonariumapp/sonarium?include_prereleases&label=release&color=d7263d" alt="release"></a>
-    <a href="https://github.com/sonariumapp/sonarium/blob/master/LICENSE"><img src="https://img.shields.io/github/license/sonariumapp/sonarium?color=7de3ff" alt="license"></a>
+    <a href="https://github.com/sonariumapp/sonarium/releases"><img src="https://img.shields.io/badge/download-git.cafe-d7263d" alt="download"></a>
+    <a href="https://github.com/sonariumapp/sonarium"><img src="https://img.shields.io/badge/release-1.0.0-d7263d" alt="release"></a>
+    <a href="https://github.com/sonariumapp/sonarium/blob/dev/LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0--only-7de3ff" alt="license"></a>
     <a href="https://sonariumapp.github.io/docs/"><img src="https://img.shields.io/badge/docs-sonariumapp.github.io-7de3ff" alt="docs"></a>
   </p>
   <p>
-    <a href="https://git.cafe/sonariumapp/sonarium/releases">Download</a> ·
+    <a href="https://github.com/sonariumapp/sonarium/releases">Download</a> ·
     <a href="https://sonariumapp.github.io">Website</a> ·
     <a href="https://sonariumapp.github.io/docs/">Docs</a> ·
     <a href="https://sonariumapp.github.io/changelog/">Changelog</a> ·
-    <a href="https://git.cafe/sonariumapp/sonarium">Source</a>
+    <a href="https://github.com/sonariumapp/sonarium">Source</a>
   </p>
 </div>
 
@@ -37,11 +39,11 @@ sonarium is a mobile and desktop first music player. local files, downloads, pla
 ## screenshots
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sonariumapp/sonarium/dev/assets/screenshots/home.png" width="180" alt="home" />
-  <img src="https://raw.githubusercontent.com/sonariumapp/sonarium/dev/assets/screenshots/playlist.png" width="180" alt="playlist with custom cover" />
-  <img src="https://raw.githubusercontent.com/sonariumapp/sonarium/dev/assets/screenshots/downloads.png" width="180" alt="offline downloads" />
-  <img src="https://raw.githubusercontent.com/sonariumapp/sonarium/dev/assets/screenshots/now-playing.png" width="180" alt="now playing" />
-  <img src="https://raw.githubusercontent.com/sonariumapp/sonarium/dev/assets/screenshots/album.png" width="180" alt="album" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-home.png" width="180" alt="home" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-playlist.png" width="180" alt="playlist with custom cover" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-downloads.png" width="180" alt="offline downloads" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-now-playing.png" width="180" alt="now playing" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-album.png" width="180" alt="album" />
 </p>
 
 ## projects
@@ -55,7 +57,7 @@ sonarium is a mobile and desktop first music player. local files, downloads, pla
 | [sonarium-community-plugins](https://github.com/sonariumapp/sonarium-community-plugins) | community plugin submissions, template, code checks and packaging |
 | [sonarium-themes](https://github.com/sonariumapp/sonarium-themes) | the curated theme registry the app reads |
 | [sonarium-community-themes](https://github.com/sonariumapp/sonarium-community-themes) | community theme submissions with full-token and contrast checks |
-| [sonariumapp.github.io](https://github.com/sonariumapp/sonariumapp.github.io) | website, docs and changelog |
+| [site](https://github.com/sonariumapp/sonariumapp.github.io) | website, docs and changelog |
 
 ## install
 
