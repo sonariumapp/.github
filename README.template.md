@@ -38,11 +38,11 @@ sonarium is an android-first music player with native audio and lossless flac st
 ## screenshots
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-home.png" width="180" alt="home" />
-  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-playlist.png" width="180" alt="playlist with custom cover" />
-  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-downloads.png" width="180" alt="offline downloads" />
-  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-now-playing.png" width="180" alt="now playing" />
-  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-album.png" width="180" alt="album" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-now-playing.png" width="180" alt="apple music theme now playing" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-lossless.png" width="180" alt="monochrome lossless flac stream picker" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-album.png" width="180" alt="spotify theme album page" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-plugins.png" width="180" alt="plugin store with streaming providers" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-settings.png" width="180" alt="appearance and performance settings" />
 </p>
 
 ## projects
