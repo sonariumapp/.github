@@ -1,10 +1,10 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/sonarium.svg" width="104" alt="Sonarium" />
   <h1>sonarium</h1>
-  <p><strong>a mobile and desktop first music player. local files, downloads, playlists, lyrics, plugins.</strong></p>
+  <p><strong>an android-first music player with native audio and lossless flac streaming. local files, downloads, playlists, lyrics, plugins.</strong></p>
   <p>
     <a href="{{app}}/releases"><img src="https://img.shields.io/badge/download-git.cafe-d7263d" alt="download"></a>
-    <a href="{{app}}"><img src="https://img.shields.io/badge/release-1.0.0-d7263d" alt="release"></a>
+    <a href="{{app}}"><img src="https://img.shields.io/badge/release-1.0.2-d7263d" alt="release"></a>
     <a href="{{app_license}}"><img src="https://img.shields.io/badge/license-AGPL--3.0--only-7de3ff" alt="license"></a>
     <a href="https://sonariumapp.github.io/docs/"><img src="https://img.shields.io/badge/docs-sonariumapp.github.io-7de3ff" alt="docs"></a>
   </p>
@@ -21,18 +21,19 @@
 
 ## what it is
 
-sonarium is a mobile and desktop first music player. local files, downloads, playlists, lyrics, plugins. built on the nuclear backend and api ecosystem, with a desktop port in progress.
+sonarium is an android-first music player with native audio and lossless flac streaming. local files, downloads, playlists, lyrics and plugins, built on the nuclear backend and api ecosystem.
 
-- **android-first playback:** a flat ui with a foreground media service for lock screen, notification, bluetooth/headset buttons and audio focus. audio plays through the webview so local eq and replaygain stay available.
-- **built for phones:** arm64-v8a and armeabi-v7a in one apk, designed for older and newer android devices, with queue and player updates isolated from playback ticks.
+- **native android audio:** a media3/exoplayer engine with a gapless queue window, native audio focus and transport, plus the foreground media service for lock screen, notification, bluetooth/headset buttons and the widget.
+- **lossless streaming:** the built-in monochrome provider streams flac up to 24-bit / 96 khz, with the real depth and sample rate read from the flac header and shown in the stream picker. youtube, soundcloud and archive.org round out the providers.
+- **built for phones:** android 8.1 through 17, arm64-v8a and armeabi-v7a in one apk, with queue and player updates isolated from playback ticks.
 - **your music:** local files, offline downloads, playlists, lyrics and plugins.
-- **1.0.0:** encrypted local backups, a privacy dashboard, strict offline mode, a signed plugin registry with rollback, a native media3 queue and release checksums with build provenance.
+- **1.0.2:** lossless monochrome streaming, spotify and apple music themes, performance mode, archive.org in the signed registry, and the android 8.1 floor. 1.0.0 added encrypted local backups, a privacy dashboard, strict offline mode, a signed plugin registry with rollback and release checksums with build provenance.
 - **nuclear backend:** uses the nuclear backend and api packages. no unrelated third-party services.
 - **private by default:** no telemetry, no tracking, no accounts, no google play, no microtransactions. a generated host blocklist (easylist and easyprivacy via adnauseam's defaults) drops known ad and tracker requests, with provider allowlists.
 - **hardened:** no in-app apk sideloading, no p2p or spotify sync server, scoped file access, and stream candidates validated before playback.
-- **hifi aware:** replaygain for local files and downloads, a dsp bypass / external eq mode, and output device info for usb dacs. webview audio is still decoded and mixed by android, so this is not bit-perfect. native dsd is on the roadmap.
+- **hifi aware:** replaygain, dsp bypass, usb dac info and a 24-bit flac path. webview and native audio are both mixed by android, so this is not an exclusive bit-perfect output. native dsd is on the roadmap.
 - **works with vpn/proxy:** built to work well on restricted networks.
-- **desktop in progress:** a linux-first desktop port is in the `sonarium-desktop` repo. not released yet.
+- **android only:** desktop builds stay private and are not published.
 
 ## screenshots
 
@@ -49,7 +50,7 @@ sonarium is a mobile and desktop first music player. local files, downloads, pla
 | repository | what it is |
 | --- | --- |
 | [sonarium]({{app}}) | the android app: playback, queue, local library, plugins, themes, jam, encrypted backups and offline mode |
-| [sonarium-desktop]({{base}}/sonarium-desktop) | the desktop port in progress, built on nuclear desktop. private, not released |
+| [sonarium-desktop]({{base}}/sonarium-desktop) | private desktop work, built on nuclear desktop. not released |
 | [sonarium-patches]({{base}}/sonarium-patches) | the fork delta and notes for turning nuclear mobile into sonarium |
 | [sonarium-plugins]({{base}}/sonarium-plugins) | the plugin registry the app reads: hash-pinned, signed, upstream sync |
 | [sonarium-community-plugins]({{base}}/sonarium-community-plugins) | community plugin submissions, template, code checks and packaging |
