@@ -4,7 +4,7 @@
   <p><strong>an android-first music player with native audio and lossless flac streaming. local files, downloads, playlists, lyrics, plugins.</strong></p>
   <p>
     <a href="{{app}}/releases"><img src="https://img.shields.io/badge/download-git.cafe-d7263d" alt="download"></a>
-    <a href="{{app}}"><img src="https://img.shields.io/badge/release-1.0.2-d7263d" alt="release"></a>
+    <a href="{{app}}"><img src="https://img.shields.io/badge/release-1.0.3-d7263d" alt="release"></a>
     <a href="{{app_license}}"><img src="https://img.shields.io/badge/license-AGPL--3.0--only-7de3ff" alt="license"></a>
     <a href="https://sonariumapp.github.io/docs/"><img src="https://img.shields.io/badge/docs-sonariumapp.github.io-7de3ff" alt="docs"></a>
   </p>
@@ -27,7 +27,7 @@ sonarium is an android-first music player with native audio and lossless flac st
 - **lossless streaming:** the built-in monochrome provider streams flac up to 24-bit / 96 khz, with the real depth and sample rate read from the flac header and shown in the stream picker. youtube, soundcloud and archive.org round out the providers.
 - **built for phones:** android 8.1 through 17, arm64-v8a and armeabi-v7a in one apk, with queue and player updates isolated from playback ticks.
 - **your music:** local files, offline downloads, playlists, lyrics and plugins.
-- **1.0.2:** lossless monochrome streaming, spotify and apple music themes, performance mode, archive.org in the signed registry, and the android 8.1 floor. 1.0.0 added encrypted local backups, a privacy dashboard, strict offline mode, a signed plugin registry with rollback and release checksums with build provenance.
+- **1.0.3:** long-session playback reliability, a themed cloudflare check with clear progress and retries, accurate source labels, automatic fallback across installed streaming sources, and android 8.1/9 export fixes. 1.0.2 added lossless monochrome streaming, spotify and apple music themes, performance mode, archive.org in the signed registry and the android 8.1 floor. 1.0.0 added encrypted local backups, a privacy dashboard, strict offline mode and a signed plugin registry with rollback.
 - **nuclear backend:** uses the nuclear backend and api packages. no unrelated third-party services.
 - **private by default:** no telemetry, no tracking, no accounts, no google play, no microtransactions. a generated host blocklist (easylist and easyprivacy via adnauseam's defaults) drops known ad and tracker requests, with provider allowlists.
 - **hardened:** no in-app apk sideloading, no p2p or spotify sync server, scoped file access, and stream candidates validated before playback.
