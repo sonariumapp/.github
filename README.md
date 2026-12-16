@@ -6,7 +6,7 @@
   <p><strong>an android-first music player with native audio and lossless flac streaming. local files, downloads, playlists, lyrics, plugins.</strong></p>
   <p>
     <a href="https://git.cafe/sonariumapp/sonarium/releases"><img src="https://img.shields.io/badge/download-releases-d7263d" alt="download"></a>
-    <a href="https://git.cafe/sonariumapp/sonarium"><img src="https://img.shields.io/badge/release-1.0.4-d7263d" alt="release"></a>
+    <a href="https://git.cafe/sonariumapp/sonarium"><img src="https://img.shields.io/badge/release-1.0.5-d7263d" alt="release"></a>
     <a href="https://git.cafe/sonariumapp/sonarium"><img src="https://img.shields.io/badge/license-AGPL--3.0--only-7de3ff" alt="license"></a>
     <a href="https://sonariumapp.github.io/docs/"><img src="https://img.shields.io/badge/docs-sonariumapp.github.io-7de3ff" alt="docs"></a>
   </p>
@@ -25,26 +25,27 @@
 
 sonarium is an android-first music player with native audio and lossless flac streaming. local files, downloads, playlists, lyrics and plugins, built on the nuclear backend and api ecosystem.
 
-- **native android audio:** a media3/exoplayer engine with a gapless queue window, native audio focus and transport, plus the foreground media service for lock screen, notification, bluetooth/headset buttons and the widget.
-- **lossless streaming:** the built-in monochrome provider streams flac up to 24-bit / 96 khz, with the real depth and sample rate read from the flac header and shown in the stream picker. youtube, soundcloud and archive.org round out the providers.
+- **native android audio:** a media3/exoplayer engine (the default on android) with a gapless queue window, native audio focus and transport, native dsp, plus the foreground media service for lock screen, notification, bluetooth/headset buttons and the widget. the webview player remains the fallback.
+- **lossless streaming:** the built-in monochrome provider streams flac up to 24-bit / 96 khz, with the reported depth and sample rate shown in the stream picker. youtube, soundcloud and archive.org round out the providers.
 - **built for phones:** android 8.1 through 17, arm64-v8a and armeabi-v7a in one apk, with queue and player updates isolated from playback ticks.
 - **your music:** local files, offline downloads, playlists, lyrics and plugins.
-- **1.0.4:** next-track prefetch and cached candidates, a native stall watchdog that only fires when data stops, a clean install that selects monochrome, strict offline for the monochrome client, wrong-track and preview rejection, a low-ram mode, lan off by default, a sonarium theme and hide slop (ai music filter). 1.0.3 added long-session playback reliability, a themed cloudflare check, accurate source labels and cross-provider fallback. 1.0.2 added lossless monochrome streaming, spotify and apple music themes, performance mode, archive.org and the android 8.1 floor. 1.0.0 added encrypted local backups, a privacy dashboard, strict offline mode and a signed plugin registry with rollback.
+- **1.0.5:** native media3 is the default engine with native dsp and live session restore, the local stream proxy requires a per-launch token, backup restore validates archives and migrations before reloading, plugin capabilities are enforced with legacy compatibility and `["none"]` default-deny, strict offline filters remote artwork, monochrome starts faster with challenge recovery and wrong-version reports, and the picker adds resolving/error/retry and cross-source search actions. 1.0.4 added next-track prefetch and cached candidates, a native stall watchdog that only fires when data stops, a clean install that selects monochrome, wrong-track and preview rejection, a low-ram mode, lan off by default, a sonarium theme and hide slop (ai music filter). 1.0.3 added long-session playback reliability, a themed cloudflare check, accurate source labels and cross-provider fallback. 1.0.2 added lossless monochrome streaming, spotify and apple music themes, performance mode, archive.org and the android 8.1 floor. 1.0.0 added encrypted local backups, a privacy dashboard, strict offline mode and a signed plugin registry with rollback.
 - **nuclear backend:** uses the nuclear backend and api packages. no unrelated third-party services.
 - **private by default:** no telemetry, no tracking, no accounts, no google play, no microtransactions. a generated host blocklist (easylist and easyprivacy via adnauseam's defaults) drops known ad and tracker requests, with provider allowlists.
 - **hardened:** no in-app apk sideloading, no p2p or spotify sync server, scoped file access, and stream candidates validated before playback.
-- **hifi aware:** replaygain, dsp bypass, usb dac info and a 24-bit flac path. webview and native audio are both mixed by android, so this is not an exclusive bit-perfect output. native dsd is on the roadmap.
+- **hifi aware:** replaygain, native dsp, dsp bypass, usb dac info and a 24-bit flac path. android still mixes the output, so this is not an exclusive bit-perfect path. native dsd is on the roadmap.
 - **works with vpn/proxy:** built to work well on restricted networks.
 - **android only:** desktop builds stay private and are not published.
 
 ## screenshots
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-brand-now-playing.webp" width="180" alt="sonarium theme now playing" />
-  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-brand-lossless.webp" width="180" alt="monochrome 24-bit flac stream picker" />
-  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-brand-dashboard.webp" width="180" alt="dashboard with jump back in and top artists" />
-  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-plugins.png" width="180" alt="plugin store with streaming providers" />
-  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-settings.png" width="180" alt="appearance and performance settings" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-now-playing-105.webp" width="180" alt="now playing in the sonarium theme" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-stream-picker-105.webp" width="180" alt="stream picker with cross-source search and wrong version action" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-album-105.webp" width="180" alt="album page with play all" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-dsp-105.webp" width="180" alt="audio settings with dsp and eq" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-settings-105.webp" width="180" alt="performance and hide slop settings" />
+  <img src="https://raw.githubusercontent.com/sonariumapp/sonariumapp.github.io/main/assets/screen-backup-105.webp" width="180" alt="privacy dashboard and encrypted backup" />
 </p>
 
 ## projects
