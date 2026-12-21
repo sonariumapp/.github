@@ -101,7 +101,7 @@ sonarium is looking for more developers, testers and translators.
 
 - **developers:** android/kotlin, rust/tauri for the desktop port, and react/typescript for the app and site
 - **device testing:** run builds on real hardware and report issues with logs or screenshots
-- **docs and translations:** improve the docs and translate the app across the 10 locales
+- **docs and translations:** improve the docs and translate the app across the 11 locales (including Hebrew and RTL)
 
 read the [contributing guide](https://sonariumapp.github.io/docs/contributing/) before you start.
 
