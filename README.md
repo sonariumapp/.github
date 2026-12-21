@@ -6,7 +6,7 @@
   <p><strong>a private, android and desktop first music player with native audio and lossless FLAC streaming.</strong></p>
   <p>
     <a href="https://git.cafe/sonariumapp/sonarium/releases"><img src="https://img.shields.io/badge/download-releases-d7263d" alt="download"></a>
-    <a href="https://git.cafe/sonariumapp/sonarium"><img src="https://img.shields.io/badge/release-1.0.5-d7263d" alt="release"></a>
+    <a href="https://git.cafe/sonariumapp/sonarium"><img src="https://img.shields.io/badge/release-1.0.6-d7263d" alt="release"></a>
     <a href="https://git.cafe/sonariumapp/sonarium"><img src="https://img.shields.io/badge/license-AGPL--3.0--only-7de3ff" alt="license"></a>
     <a href="https://sonariumapp.github.io/docs/"><img src="https://img.shields.io/badge/docs-sonariumapp.github.io-7de3ff" alt="docs"></a>
   </p>
