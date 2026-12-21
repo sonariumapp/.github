@@ -93,6 +93,16 @@ the delta patch, fork notes and regeneration scripts live in
 ([git.cafe](https://git.cafe/sonariumapp/sonarium-patches)). 1.0.0 shipped, so
 that repo is archived: the patches stay readable, no new deltas are added.
 
+## help wanted
+
+sonarium is looking for more developers, testers and translators.
+
+- **developers:** android/kotlin, rust/tauri for the desktop port, and react/typescript for the app and site
+- **device testing:** run builds on real hardware and report issues with logs or screenshots
+- **docs and translations:** improve the docs and translate the app across the 10 locales
+
+read the [contributing guide](https://sonariumapp.github.io/docs/contributing/) before you start.
+
 ## credits
 
 - [nuclear](https://github.com/nukeop/nuclear) backend and API by nukeop and contributors
