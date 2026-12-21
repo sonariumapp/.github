@@ -66,6 +66,8 @@ sonarium is an android-first music player with native audio and lossless flac st
 - **GitCafe Releases:** [signed apk](https://git.cafe/sonariumapp/sonarium/releases)
 - **GitHub mirror:** [releases](https://github.com/sonariumapp/sonarium/releases)
 - **Obtainium:** add `https://github.com/sonariumapp/sonarium`.
+- **Komi Store:** search `Sonarium` (indexed automatically from GitHub releases).
+- **HoloMarket:** tagged releases are submitted for owner review.
 - **Desktop:** not available yet. the port is in progress and has no download.
 
 ## desktop
