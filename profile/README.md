@@ -41,7 +41,7 @@ sonarium is a private, android and desktop first music player with native Media3
 | repository | what it is |
 | --- | --- |
 | [sonarium](https://github.com/sonariumapp/sonarium) | the android app: playback, queue, local library, plugins, themes, jam, encrypted backups and offline mode |
-| [sonarium-desktop](https://codeberg.org/sonariumapp/sonarium-desktop) | private desktop work, built on nuclear desktop. not released |
+| [sonarium-desktop](https://github.com/sonariumapp/sonarium-desktop) | private desktop work, built on nuclear desktop. not released |
 | [sonarium-patches](https://github.com/sonariumapp/sonarium-patches) | the fork delta and notes for turning nuclear mobile into sonarium |
 | [sonarium-plugins](https://github.com/sonariumapp/sonarium-plugins) | the plugin registry the app reads: hash-pinned, signed, upstream sync |
 | [sonarium-community-plugins](https://github.com/sonariumapp/sonarium-community-plugins) | community plugin submissions, template, code checks and packaging |
